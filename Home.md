@@ -1,3 +1,2 @@
-Welcome to the islandora_demo_objects wiki!
+Demo objects in sandbox.islandora.ca are ingested using [Islandora Workbench](https://github.com/mjordan/islandora_workbench), a "command-line tool that allows creation, updating, and deletion of Islandora content from CSV data." This spreadsheet is maintained in [Google Sheets](https://docs.google.com/spreadsheets/d/1DV0Ka0ZafZq3RgCn0x_AetFtlmnMuNFltzck2QL0ApY/edit#gid=2042408311) to make it easier to view and manipulate. Once edits are made, the main sheet is downloaded and committed to this repository, and then applied to the nightly build of Sandbox. 
 
-These objects are ingested via a [Google Spreadsheet formatted for Workbench](https://docs.google.com/spreadsheets/d/1DV0Ka0ZafZq3RgCn0x_AetFtlmnMuNFltzck2QL0ApY/edit#gid=2042408311). This sheet is downloaded as a .csv and committed to the repository. 
